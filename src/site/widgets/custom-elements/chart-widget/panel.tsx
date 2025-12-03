@@ -41,7 +41,7 @@ const Panel: FC = () => {
 
   return (
     <WixDesignSystemProvider>
-      <SidePanel width="300">
+      <SidePanel width="404">
         {loaded && (
           <SidePanel.Content noPadding>
             <ChartType
