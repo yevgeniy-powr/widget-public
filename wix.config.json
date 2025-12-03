@@ -1,0 +1,5 @@
+{
+  "$schema": "https://dev.wix.com/wix-cli/schemas/wix-config.json",
+  "appId": "17b1562f-80c9-4b0a-89a4-c02deb444301",
+  "projectId": "chart-widget-test-1"
+}

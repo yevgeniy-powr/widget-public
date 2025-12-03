@@ -1,0 +1,20 @@
+{
+  "$schema": "https://dev.wix.com/wix-cli/schemas/custom-element.json",
+  "id": "5b364e62-ac1d-4c9b-8976-450253837482",
+  "name": "Chart Widget",
+  "width": {
+    "defaultWidth": 400,
+    "allowStretch": true
+  },
+  "height": {
+    "defaultHeight": 400
+  },
+  "installation": {
+    "autoAddToSite": true,
+    "essential": false
+  },
+  "presets": [{
+    "id": "2be70280-8620-421d-8f51-c90e58188b8e",
+    "thumbnailUrl": "../../../../../assets/chart-widget/thumbnail.png"
+  }]
+}
